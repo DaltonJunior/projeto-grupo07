@@ -1,0 +1,28 @@
+plataforma,vendas_global_mi,jogos_registrados,plataforma_original,tipo,fabricante,ainda_a_venda,unidades_valor_minimo,unidades_mi,ano_lancamento,jogos_vendidos_por_console
+PlayStation 2,1255.64,2161,PlayStation 2,Home,Sony,False,False,160.0,2000,7.85
+Xbox 360,979.96,1265,Xbox 360,Home,Microsoft,False,False,84.0,2005,11.67
+PlayStation 3,957.84,1329,PlayStation 3,Home,Sony,False,False,87.4,2006,10.96
+Wii,926.71,1325,Wii,Home,Nintendo,False,False,101.63,2006,9.12
+Nintendo DS,822.49,2163,Nintendo DS,Handheld,Nintendo,False,False,154.02,2004,5.34
+PlayStation,730.66,1196,PlayStation,Home,Sony,False,False,102.49,1994,7.13
+Game Boy Advance,318.5,822,Game Boy Advance,Handheld,Nintendo,False,False,81.51,2001,3.91
+PlayStation Portable,296.28,1213,PlayStation Portable,Handheld,Sony,False,False,80.0,2004,3.7
+PlayStation 4,278.1,336,PlayStation 4,Home,Sony,True,False,117.2,2013,2.37
+Xbox,258.26,824,Xbox,Home,Microsoft,False,False,24.0,2001,10.76
+Game Boy,255.45,98,Game Boy & Game Boy Color,Handheld,Nintendo,False,False,118.69,1989,2.15
+NES,251.07,98,Family Computer/Nintendo Entertainment System,Home,Nintendo,False,False,61.91,1983,4.06
+Nintendo 3DS,247.46,509,Nintendo 3DS,Handheld,Nintendo,False,False,75.94,2011,3.26
+Nintendo 64,218.88,319,Nintendo 64,Home,Nintendo,False,False,32.93,1996,6.65
+SNES,200.05,239,Super Famicom/Super Nintendo Entertainment System,Home,Nintendo,False,False,49.1,1990,4.07
+GameCube,199.36,556,Nintendo GameCube,Home,Nintendo,False,False,21.74,2001,9.17
+Xbox One,141.06,213,Xbox One,Home,Microsoft,False,False,58.0,2013,2.43
+Atari 2600,97.08,133,Atari 2600,Home,Atari,False,False,30.0,1977,3.24
+Wii U,81.86,143,Wii U,Home,Nintendo,False,False,13.56,2012,6.04
+PlayStation Vita,61.93,413,PlayStation Vita,Handheld,Sony,False,False,16.0,2011,3.87
+Sega Saturn,33.59,173,Sega Saturn,Home,Sega,False,False,9.26,1994,3.63
+Mega Drive,28.36,27,Mega Drive/Genesis,Home,Sega,False,False,30.75,1988,0.92
+Dreamcast,15.97,52,Dreamcast,Home,Sega,False,False,9.13,1998,1.75
+WonderSwan,1.42,6,WonderSwan & WonderSwan Color,Handheld,Bandai,False,False,3.5,1999,0.41
+PC Engine,0.16,2,PC Engine/TurboGrafx-16,Home,NEC/Hudson Soft,False,False,10.0,1987,0.02
+3DO,0.1,3,3DO,Home,The 3DO Company,False,False,2.0,1993,0.05
+Game Gear,0.04,1,Game Gear,Handheld,Sega,False,False,14.0,1990,0.0

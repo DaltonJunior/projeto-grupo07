@@ -1,0 +1,51 @@
+posicao,titulo,vendas_wiki_mi,franquia,plataforma,ano,desenvolvedora,publicadora,chave_titulo
+1,Tetris,520.0,Tetris,Multi-platform,1988,Various,Various,tetris
+1,Minecraft,425.0,Minecraft,Multi-platform,2011,Mojang Studios,Mojang Studios,minecraft
+3,Grand Theft Auto V,235.0,Grand Theft Auto,Multi-platform,2013,Rockstar North,Rockstar Games,grand theft auto v
+4,Red Dead Redemption 2,89.0,Red Dead,Multi-platform,2018,Rockstar Games,Rockstar Games,red dead redemption 2
+5,Wii Sports,82.9,Wii,Wii,2006,Nintendo EAD,Nintendo,wii sports
+6,Mario Kart 8 / Deluxe,80.46,Mario Kart,Wii U / Nintendo Switch,2014,Nintendo EAD / Nintendo EPD,Nintendo,mario kart 8 deluxe
+7,PUBG: Battlegrounds,75.0,PUBG Universe,Multi-platform,2017,PUBG Studios,Krafton,pubg battlegrounds
+8,Terraria,70.0,,Multi-platform,2011,Re-Logic,Re-Logic / 505 Games,terraria
+9,The Elder Scrolls V: Skyrim,65.0,The Elder Scrolls,Multi-platform,2011,Bethesda Game Studios,Bethesda Softworks,the elder scrolls v skyrim
+9,The Witcher 3: Wild Hunt,65.0,The Witcher,Multi-platform,2015,CD Projekt Red,CD Projekt,the witcher 3 wild hunt
+11,Super Mario Bros.,58.0,Super Mario,Multi-platform,1985,Nintendo R&D4,Nintendo,super mario bros
+11,Human: Fall Flat,58.0,,Multi-platform,2016,No Brakes Games,Curve Digital,human fall flat
+13,Animal Crossing: New Horizons,50.63,Animal Crossing,Nintendo Switch,2020,Nintendo EPD,Nintendo,animal crossing new horizons
+14,The Sims,50.0,The Sims,Multi-platform,2000,Maxis,Electronic Arts,the sims
+14,Stardew Valley,50.0,,Multi-platform,2016,ConcernedApe,Chucklefish / ConcernedApe,stardew valley
+14,Overwatch,50.0,Overwatch,Multi-platform,2016,Blizzard Entertainment,Blizzard Entertainment,overwatch
+17,Pokémon Red / Blue / Yellow,47.44,Pokémon,Multi-platform,1996,Game Freak,Nintendo,pokemon red blue yellow
+18,Wii Fit / Plus,43.8,Wii,Wii,2007,Nintendo EAD,Nintendo,wii fit plus
+19,Call of Duty: Black Ops III,43.0,Call of Duty,Multi-platform,2015,Treyarch,Activision,call of duty black ops iii
+20,Call of Duty: Modern Warfare,41.0,Call of Duty,Multi-platform,2019,Infinity Ward,Activision,call of duty modern warfare
+21,Sonic the Hedgehog,40.0,Sonic the Hedgehog,Multi-platform,1991,Sonic Team,Sega,sonic the hedgehog
+21,Payday 2,40.0,Payday,Multi-platform,2013,Overkill Software,505 Games,payday 2
+21,Cyberpunk 2077,40.0,Cyberpunk,Multi-platform,2020,CD Projekt Red,CD Projekt,cyberpunk 2077
+21,Hogwarts Legacy,40.0,Wizarding World,Multi-platform,2023,Avalanche Software,Warner Bros. Games,hogwarts legacy
+25,Super Smash Bros. Ultimate,38.5,Super Smash Bros.,Nintendo Switch,2018,Bandai Namco Studios / Sora Ltd.,Nintendo,super smash bros ultimate
+26,Mario Kart Wii,37.38,Mario Kart,Wii,2008,Nintendo EAD,Nintendo,mario kart wii
+27,The Legend of Zelda: Breath of the Wild,35.98,The Legend of Zelda,Multi-platform,2017,Nintendo EPD,Nintendo,the legend of zelda breath of the wild
+28,Fallout 4,35.0,Fallout,Multi-platform,2015,Bethesda Game Studios,Bethesda Softworks,fallout 4
+29,Wii Sports Resort,33.14,Wii,Wii,2009,Nintendo EAD,Nintendo,wii sports resort
+30,Grand Theft Auto VI,32.5,Grand Theft Auto,Multi-platform,2026,Rockstar Games,Rockstar Games,grand theft auto vi
+31,Super Mario Odyssey,31.06,Super Mario,Nintendo Switch,2017,Nintendo EPD,Nintendo,super mario odyssey
+32,Borderlands 2,31.0,Borderlands,Multi-platform,2012,Gearbox Software,2K Games,borderlands 2
+33,New Super Mario Bros.,30.8,Super Mario,Nintendo DS,2006,Nintendo EAD,Nintendo,new super mario bros
+33,Monster Hunter: World,30.8,Monster Hunter,Multi-platform,2018,Capcom,Capcom,monster hunter world
+35,New Super Mario Bros. Wii,30.32,Super Mario,Wii,2009,Nintendo EAD,Nintendo,new super mario bros wii
+36,Pokémon Gold / Silver / Crystal,30.12,Pokémon,Game Boy Color,1999,Game Freak,Nintendo,pokemon gold silver crystal
+37,Phasmophobia,30.0,,Multi-platform,2020,Kinetic Games,Kinetic Games,phasmophobia
+37,Call of Duty: Black Ops Cold War,30.0,Call of Duty,Multi-platform,2020,Treyarch / Raven Software,Activision,call of duty black ops cold war
+37,It Takes Two,30.0,,Multi-platform,2021,Hazelight Studios,Electronic Arts,it takes two
+37,Elden Ring,30.0,Elden Ring,Multi-platform,2022,FromSoftware,Bandai Namco,elden ring
+41,Pokémon Scarlet / Violet,28.66,Pokémon,Nintendo Switch,2022,Game Freak,Nintendo / The Pokémon Company,pokemon scarlet violet
+42,Duck Hunt,28.3,,NES,1984,Nintendo R&D1,Nintendo,duck hunt
+43,Wii Play,28.02,Wii,Wii,2006,Nintendo EAD,Nintendo,wii play
+44,Black Myth: Wukong,28.0,Black Myth,Multi-platform,2024,Game Science,Game Science,black myth wukong
+45,Grand Theft Auto: San Andreas,27.5,Grand Theft Auto,Multi-platform,2004,Rockstar North,Rockstar Games,grand theft auto san andreas
+46,Pokémon Sword / Shield,27.36,Pokémon,Nintendo Switch,2019,Game Freak,Nintendo / The Pokémon Company,pokemon sword shield
+47,Call of Duty: Modern Warfare 3,26.5,Call of Duty,Multi-platform,2011,Infinity Ward / Sledgehammer Games,Activision,call of duty modern warfare 3
+48,Call of Duty: Black Ops,26.2,Call of Duty,Multi-platform,2010,Treyarch,Activision,call of duty black ops
+49,Pokémon Sun / Moon / Ultra Sun / Ultra Moon,25.62,Pokémon,Nintendo 3DS,2016,Game Freak,Nintendo / The Pokémon Company,pokemon sun moon ultra sun ultra moon
+50,Garry's Mod,25.56,,PC,2006,Facepunch Studios,Valve,garry s mod

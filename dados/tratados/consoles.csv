@@ -1,0 +1,60 @@
+plataforma_original,tipo,fabricante,ainda_a_venda,unidades_valor_minimo,unidades_mi,ano_lancamento,plataforma
+PlayStation 2,Home,Sony,False,False,160.0,2000,PlayStation 2
+Nintendo Switch,Hybrid,Nintendo,True,False,157.2,2017,Nintendo Switch
+Nintendo DS,Handheld,Nintendo,False,False,154.02,2004,Nintendo DS
+Game Boy & Game Boy Color,Handheld,Nintendo,False,False,118.69,1989,Game Boy
+PlayStation 4,Home,Sony,True,False,117.2,2013,PlayStation 4
+PlayStation,Home,Sony,False,False,102.49,1994,PlayStation
+Wii,Home,Nintendo,False,False,101.63,2006,Wii
+PlayStation 5,Home,Sony,True,True,100.0,2020,PlayStation 5
+PlayStation 3,Home,Sony,False,False,87.4,2006,PlayStation 3
+Xbox 360,Home,Microsoft,False,False,84.0,2005,Xbox 360
+Game Boy Advance,Handheld,Nintendo,False,False,81.51,2001,Game Boy Advance
+PlayStation Portable,Handheld,Sony,False,False,80.0,2004,PlayStation Portable
+Nintendo 3DS,Handheld,Nintendo,False,False,75.94,2011,Nintendo 3DS
+Family Computer/Nintendo Entertainment System,Home,Nintendo,False,False,61.91,1983,NES
+Xbox One,Home,Microsoft,False,False,58.0,2013,Xbox One
+Super Famicom/Super Nintendo Entertainment System,Home,Nintendo,False,False,49.1,1990,SNES
+Xbox Series X/S,Home,Microsoft,True,False,35.0,2020,Xbox Series X/S
+Nintendo 64,Home,Nintendo,False,False,32.93,1996,Nintendo 64
+Mega Drive/Genesis,Home,Sega,False,False,30.75,1988,Mega Drive
+Atari 2600,Home,Atari,False,False,30.0,1977,Atari 2600
+Nintendo Switch 2,Hybrid,Nintendo,True,False,26.35,2025,Nintendo Switch 2
+Xbox,Home,Microsoft,False,False,24.0,2001,Xbox
+Nintendo GameCube,Home,Nintendo,False,False,21.74,2001,GameCube
+Quest 2,VR headset,Reality Labs,False,False,20.0,2020,Quest 2
+PlayStation Vita,Handheld,Sony,False,False,16.0,2011,PlayStation Vita
+Game Gear,Handheld,Sega,False,False,14.0,1990,Game Gear
+Wii U,Home,Nintendo,False,False,13.56,2012,Wii U
+Sega Mark III/Master System,Home,Sega,False,False,13.0,1985,Sega Mark III/Master System
+V.Smile & V.Motion,Home,VTech,False,False,11.0,2004,V.Smile & V.Motion
+PC Engine/TurboGrafx-16,Home,NEC/Hudson Soft,False,False,10.0,1987,PC Engine
+Sega Saturn,Home,Sega,False,False,9.26,1994,Sega Saturn
+Dreamcast,Home,Sega,False,False,9.13,1998,Dreamcast
+Master System (Brazilian variants),Home,Tectoy,False,False,8.0,1989,Master System (Brazilian variants)
+Leapster,Handheld,Leapfrog,False,False,7.0,2003,Leapster
+Dendy (famiclone),Home,Micro Genius,False,False,6.0,1992,Dendy (famiclone)
+Super NES Classic Edition,Dedicated,Nintendo,False,False,5.28,2017,Super NES Classic Edition
+Advanced Pico Beena,Home,Sega,False,False,4.1,2005,Advanced Pico Beena
+Sega Pico,Home,Sega,False,False,3.8,1993,Sega Pico
+Intellivision,Home,Mattel,False,False,3.75,1980,Intellivision
+NES Classic Edition,Dedicated,Nintendo,False,False,3.56,2016,NES Classic Edition
+WonderSwan & WonderSwan Color,Handheld,Bandai,False,False,3.5,1999,WonderSwan
+Color TV-Game,Dedicated,Nintendo,False,False,3.0,1977,Color TV-Game
+Mega Drive (Brazilian variants),Home,Tectoy,False,False,3.0,1990,Mega Drive (Brazilian variants)
+N-Gage,Handheld,Nokia,False,False,3.0,2003,N-Gage
+ColecoVision,Home,Coleco,False,True,2.0,1982,ColecoVision
+Magnavox Odyssey²,Home,Magnavox/Philips,False,False,2.0,1978,Magnavox Odyssey²
+Sega SG-1000,Home,Sega,False,False,2.0,1983,Sega SG-1000
+Atari Lynx,Handheld,Atari,False,False,2.0,1989,Atari Lynx
+3DO,Home,The 3DO Company,False,False,2.0,1993,3DO
+Neo Geo Pocket & Neo Geo Pocket Color,Handheld,SNK,False,False,2.0,1998,Neo Geo Pocket & Neo Geo Pocket Color
+Oculus Go,VR headset,Oculus,False,False,2.0,2018,Oculus Go
+Meta Quest 3,VR headset,Reality Labs,True,True,1.7,2023,Meta Quest 3
+Mega Drive/Genesis Mini,Dedicated,Sega,False,True,1.5,2019,Mega Drive/Genesis Mini
+Telstar,Dedicated,Coleco,False,True,1.0,1976,Telstar
+Atari 7800,Home,Atari,False,True,1.0,1986,Atari 7800
+Philips CD-i,Home,Philips,False,True,1.0,1990,Philips CD-i
+Atari 5200,Home,Atari,False,False,1.0,1982,Atari 5200
+Pegasus (famiclone),Home,Micro Genius,False,False,1.0,1991,Pegasus (famiclone)
+Nex Playground,Home,Nex,True,False,1.0,2023,Nex Playground
