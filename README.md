@@ -28,32 +28,58 @@ Games. No trabalho de limpeza de dados nós arrumamos a tabela da Wikipédia com
 
 ## Como rodar o projeto
 
-Testado no Linux com Python 3.
+Testado no Linux e no Windows com Python 3.11.
 
-1. Clonar o repositório:
-   ```bash
-   git clone https://github.com/DaltonJunior/projeto-grupo07.git
-   cd projeto-grupo07
-   ```
-2. Criar e ativar o ambiente virtual:
-   ```bash
-   python3 -m venv .venv
-   source .venv/bin/activate
-   ```
-   No Windows, a ativação é `.venv\Scripts\activate`.
-3. Instalar as bibliotecas:
-   ```bash
-   pip install -r requirements.txt
-   ```
-4. (Opcional) Baixar de novo as páginas da Wikipédia. Os dados brutos já estão em `dados/brutos/`, então este passo só é necessário para atualizar a coleta:
-   ```bash
-   python coleta_dados.py
-   ```
-   O `vgsales.csv` precisa ser baixado manualmente no Kaggle, porque o site exige login.
-5. Abrir o Jupyter (`jupyter notebook`) e rodar os notebooks na ordem, com o kernel do `.venv`:
-   1. `notebooks/01_extracao_integracao.ipynb`
-   2. `notebooks/02_etl_sql.ipynb`
-   3. `notebooks/03_eda_visualizacao.ipynb`
+### 1. Clonar o repositório
+
+```bash
+git clone https://github.com/DaltonJunior/projeto-grupo07.git
+cd projeto-grupo07
+```
+
+### 2. Preparar o ambiente
+
+O projeto usa um ambiente virtual (`.venv`), que é uma pasta com um Python só do projeto. Assim as bibliotecas são instaladas sem mexer no Python do computador.
+
+#### Linux
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+Se o primeiro comando der erro de `ensurepip`, instale o pacote do sistema antes: `sudo apt install python3-venv`.
+
+#### Windows
+
+No PowerShell, dentro da pasta do projeto:
+
+```powershell
+python -m venv .venv
+.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+```
+
+### 3. (Opcional) Baixar de novo as páginas da Wikipédia
+
+Os dados brutos já estão em `dados/brutos/`, então este passo só é necessário para atualizar a coleta:
+
+```bash
+python coleta_dados.py
+```
+
+O `vgsales.csv` precisa ser baixado manualmente no Kaggle, porque o site exige login.
+
+### 4. Rodar os notebooks
+
+Abra o Jupyter com `jupyter notebook` (com o ambiente ativo) ou abra a pasta no VS Code. No VS Code, basta abrir o notebook e escolher o kernel `.venv` no canto superior direito.
+
+Rode os notebooks na ordem, com **Restart & Run All**:
+
+1. `notebooks/01_extracao_integracao.ipynb`
+2. `notebooks/02_etl_sql.ipynb`
+3. `notebooks/03_eda_visualizacao.ipynb`
 
 ## Vídeo do pitch
 
