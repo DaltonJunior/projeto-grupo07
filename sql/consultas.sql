@@ -1,6 +1,7 @@
--- Consultas do projeto (CP2) - Grupo 7 (Games)
+-- Consultas do projeto - Grupo 7 (Games)
 -- Banco: dados/projeto.db (SQLite), gerado pelo notebook 02_etl_sql.ipynb
 -- Tabelas: dim_plataforma, fato_vendas_kaggle, jogos_wikipedia, comparacao
+-- VIEW final: vw_plataformas (consulta 10), usada no notebook 03_eda_visualizacao.ipynb
 
 -- Consulta 1 (qualidade de dados: chaves sem par)
 -- Pergunta: quais plataformas do Kaggle não têm console correspondente na tabela de consoles,
@@ -71,3 +72,106 @@ SELECT CASE
 FROM fato_vendas_kaggle
 GROUP BY faixa_vendas
 ORDER BY faixa_vendas;
+
+-- Consulta 6 (CTE)
+-- Pergunta: qual a participação de cada fabricante de console nas vendas de jogos do Kaggle?
+WITH vendas_por_fabricante AS (
+    SELECT d.fabricante,
+           COUNT(*) AS registros,
+           SUM(v.vendas_global_mi) AS vendas_mi
+    FROM fato_vendas_kaggle AS v
+    JOIN dim_plataforma AS d ON d.plataforma = v.plataforma
+    GROUP BY d.fabricante
+),
+total AS (
+    SELECT SUM(vendas_mi) AS total_mi FROM vendas_por_fabricante
+)
+SELECT f.fabricante,
+       f.registros,
+       ROUND(f.vendas_mi, 2) AS vendas_mi,
+       ROUND(100.0 * f.vendas_mi / t.total_mi, 1) AS participacao_pct
+FROM vendas_por_fabricante AS f
+CROSS JOIN total AS t
+ORDER BY f.vendas_mi DESC;
+
+-- Consulta 7 (window function: RANK)
+-- Pergunta: quais são as 3 editoras que mais vendem jogos em cada fabricante de console?
+WITH editora_fabricante AS (
+    SELECT d.fabricante,
+           v.publicadora,
+           SUM(v.vendas_global_mi) AS vendas_mi
+    FROM fato_vendas_kaggle AS v
+    JOIN dim_plataforma AS d ON d.plataforma = v.plataforma
+    GROUP BY d.fabricante, v.publicadora
+),
+ranking AS (
+    SELECT fabricante,
+           publicadora,
+           ROUND(vendas_mi, 2) AS vendas_mi,
+           RANK() OVER (PARTITION BY fabricante ORDER BY vendas_mi DESC) AS posicao
+    FROM editora_fabricante
+)
+SELECT fabricante, posicao, publicadora, vendas_mi
+FROM ranking
+WHERE posicao <= 3
+  AND fabricante IN ('Nintendo', 'Sony', 'Microsoft', 'Sega')
+ORDER BY fabricante, posicao;
+
+-- Consulta 8 (window functions: LAG, soma acumulada e RANK)
+-- Pergunta: como as vendas de jogos evoluíram ano a ano, e qual foi o ano de pico?
+WITH por_ano AS (
+    SELECT ano, SUM(vendas_global_mi) AS vendas_mi
+    FROM fato_vendas_kaggle
+    WHERE ano IS NOT NULL
+    GROUP BY ano
+)
+SELECT ano,
+       ROUND(vendas_mi, 2) AS vendas_mi,
+       ROUND(vendas_mi - LAG(vendas_mi) OVER (ORDER BY ano), 2) AS variacao_mi,
+       ROUND(SUM(vendas_mi) OVER (ORDER BY ano), 2) AS acumulado_mi,
+       RANK() OVER (ORDER BY vendas_mi DESC) AS posicao
+FROM por_ano
+ORDER BY ano;
+
+-- Consulta 9 (funções de texto: UPPER, TRIM, REPLACE)
+-- Pergunta: existem editoras escritas de formas diferentes por causa das filiais regionais?
+-- Quanto elas vendem quando juntamos as grafias?
+WITH editoras AS (
+    SELECT publicadora,
+           UPPER(TRIM(REPLACE(REPLACE(REPLACE(publicadora, ' Europe', ''), ' America', ''), ' Japan', ''))) AS editora_padronizada,
+           SUM(vendas_global_mi) AS vendas_mi
+    FROM fato_vendas_kaggle
+    GROUP BY publicadora
+)
+SELECT editora_padronizada,
+       COUNT(*) AS grafias,
+       GROUP_CONCAT(publicadora, ' | ') AS grafias_originais,
+       ROUND(SUM(vendas_mi), 2) AS vendas_mi
+FROM editoras
+GROUP BY editora_padronizada
+HAVING COUNT(*) > 1
+ORDER BY vendas_mi DESC;
+
+-- Consulta 10 (VIEW final que alimenta a EDA e os gráficos do notebook 03)
+-- Uma linha por console com vendas no Kaggle: fabricante, unidades vendidas do console,
+-- vendas de jogos (total e por região) e jogos vendidos por console.
+DROP VIEW IF EXISTS vw_plataformas;
+CREATE VIEW vw_plataformas AS
+SELECT d.plataforma,
+       d.fabricante,
+       d.tipo,
+       d.ano_lancamento,
+       d.unidades_mi,
+       d.ainda_a_venda,
+       COUNT(*) AS jogos_registrados,
+       ROUND(SUM(v.vendas_global_mi), 2) AS vendas_jogos_mi,
+       ROUND(SUM(v.vendas_na_mi), 2) AS vendas_na_mi,
+       ROUND(SUM(v.vendas_eu_mi), 2) AS vendas_eu_mi,
+       ROUND(SUM(v.vendas_jp_mi), 2) AS vendas_jp_mi,
+       ROUND(SUM(v.vendas_outras_mi), 2) AS vendas_outras_mi,
+       ROUND(SUM(v.vendas_global_mi) / d.unidades_mi, 2) AS jogos_por_console,
+       MIN(v.ano) AS primeiro_ano_kaggle,
+       MAX(v.ano) AS ultimo_ano_kaggle
+FROM dim_plataforma AS d
+JOIN fato_vendas_kaggle AS v ON v.plataforma = d.plataforma
+GROUP BY d.plataforma, d.fabricante, d.tipo, d.ano_lancamento, d.unidades_mi, d.ainda_a_venda;
