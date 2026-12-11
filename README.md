@@ -83,4 +83,6 @@ Rode os notebooks na ordem, com **Restart & Run All**:
 
 ## Vídeo do pitch
 
-Em breve.
+Link do vídeo (Google Drive): https://drive.google.com/file/d/18eBajMs9Ds92irgWI7ilyxwrkWIbWm_P/view?usp=sharing
+
+O link também está em `docs/pitch_video.md`, e os slides usados no vídeo estão em `docs/pitch_slides.pdf`.
